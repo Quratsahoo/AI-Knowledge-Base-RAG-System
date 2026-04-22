@@ -1,0 +1,40 @@
+{
+  "name": "nest-rag-knowledgebase",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "ts-node -r tsconfig-paths/register src/main.ts",
+    "start:dev": "nodemon --watch 'src/**/*.ts' --exec 'ts-node' src/main.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "jest",
+    "seed": "ts-node src/scripts/seed.ts"
+  },
+  "dependencies": {
+    "@nestjs/common": "^9.0.0",
+    "@nestjs/core": "^9.0.0",
+    "@nestjs/platform-express": "^9.0.0",
+    "axios": "^1.15.0",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.0",
+    "dotenv": "^16.0.0",
+    "mammoth": "^1.4.18",
+    "multer": "^1.4.5-lts.1",
+    "nest-winston": "^1.7.0",
+    "openai": "^4.21.0",
+    "pdf-parse": "^1.1.1",
+    "sqlite3": "^5.1.6",
+    "uuid": "^9.0.0",
+    "winston": "^3.8.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.17",
+    "@types/jest": "^29.5.2",
+    "@types/multer": "^2.1.0",
+    "@types/node": "^20.0.0",
+    "jest": "^29.6.1",
+    "nodemon": "^3.0.1",
+    "ts-jest": "^29.1.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.1.3"
+  }
+}
